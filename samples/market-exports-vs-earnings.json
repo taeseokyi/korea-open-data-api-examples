@@ -1,0 +1,124 @@
+{
+  "quarters": [
+    {
+      "quarter": "2026-Q2",
+      "exports": {
+        "2710": {
+          "yoy_pct": 44,
+          "months": 3,
+          "partial": false
+        },
+        "8542": {
+          "yoy_pct": 162.6,
+          "months": 3,
+          "partial": false
+        },
+        "8703": {
+          "yoy_pct": -3.1,
+          "months": 3,
+          "partial": false
+        },
+        "8901": {
+          "yoy_pct": 29,
+          "months": 3,
+          "partial": false
+        },
+        "total": {
+          "yoy_pct": 57.2,
+          "months": 3,
+          "partial": false
+        }
+      },
+      "earnings": {
+        "yoy_pct": 403.6,
+        "change": "+403.6%",
+        "reason": null,
+        "corps_matched": 2473
+      }
+    },
+    {
+      "quarter": "2026-Q3",
+      "exports": {
+        "2710": {
+          "yoy_pct": 65.8,
+          "months": 3,
+          "partial": false
+        },
+        "8542": {
+          "yoy_pct": 196.1,
+          "months": 3,
+          "partial": false
+        },
+        "8703": {
+          "yoy_pct": -8.8,
+          "months": 3,
+          "partial": false
+        },
+        "8901": {
+          "yoy_pct": 9.3,
+          "months": 3,
+          "partial": false
+        },
+        "total": {
+          "yoy_pct": 72.4,
+          "months": 3,
+          "partial": false
+        }
+      },
+      "earnings": {
+        "yoy_pct": 129.6,
+        "change": "+129.6%",
+        "reason": null,
+        "corps_matched": 2480
+      }
+    },
+    {
+      "quarter": "2026-Q4",
+      "exports": {
+        "2710": {
+          "yoy_pct": 84,
+          "months": 1,
+          "partial": true
+        },
+        "8542": {
+          "yoy_pct": 203.7,
+          "months": 1,
+          "partial": true
+        },
+        "8703": {
+          "yoy_pct": 16.3,
+          "months": 1,
+          "partial": true
+        },
+        "8901": {
+          "yoy_pct": 13.1,
+          "months": 1,
+          "partial": true
+        },
+        "total": {
+          "yoy_pct": 97.1,
+          "months": 2,
+          "partial": true
+        }
+      },
+      "earnings": {
+        "yoy_pct": null,
+        "change": null,
+        "reason": "아직 없음",
+        "corps_matched": 0
+      }
+    }
+  ],
+  "series": {
+    "2710": "Petroleum products (HS 2710)",
+    "8542": "Integrated circuits (HS 8542)",
+    "8703": "Passenger cars (HS 8703)",
+    "8901": "Ships (HS 8901)",
+    "total": "Total exports"
+  },
+  "basis": "Exports group Korea Customs Service monthly FOB dollar values by calendar quarter. A complete quarter sums its three months; a partial quarter sums the months present and compares each with the same month a year earlier. Earnings is the sum of listed companies' single-quarter net income, a quarter taken as the cumulative figure minus the previous cumulative of the same year. Sources: Korea Customs Service via data.go.kr and OpenDART. Numbers only.",
+  "fetched_at": "2026-12-08T03:31:38Z",
+  "_source": "Korea Customs Service (data.go.kr) / OpenDART",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}

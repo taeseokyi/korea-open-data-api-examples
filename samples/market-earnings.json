@@ -1,0 +1,230 @@
+{
+  "period": "2026-Q3",
+  "year": 2026,
+  "reprt_code": "11014",
+  "period_end": "2026-09-30",
+  "corps_counted": 2541,
+  "corps_total": 2632,
+  "net_income_sum": 613297872745857,
+  "net_income_prev_sum": 197506304046139,
+  "change": "+210.5%",
+  "top_n": 2,
+  "top_share_pct": 60,
+  "ex_top_change": "+70.0%",
+  "up": 1376,
+  "down": 1165,
+  "profit": 1596,
+  "loss": 945,
+  "median_change_pct": -3.1,
+  "median_excluded": 953,
+  "window_open": true,
+  "markets": {
+    "Y": {
+      "corps_counted": 782,
+      "net_income_sum": 603216659892246,
+      "net_income_prev_sum": 190473774385981,
+      "change": "+216.7%",
+      "top_share_pct": 61,
+      "ex_top_change": "+71.4%",
+      "up": 441,
+      "down": 341,
+      "profit": 604,
+      "loss": 178,
+      "median_change_pct": 3.9,
+      "median_excluded": 163
+    },
+    "K": {
+      "corps_counted": 1759,
+      "net_income_sum": 10081212853611,
+      "net_income_prev_sum": 7032529660158,
+      "change": "+43.4%",
+      "top_share_pct": 18.6,
+      "ex_top_change": "+45.0%",
+      "up": 935,
+      "down": 824,
+      "profit": 992,
+      "loss": 767,
+      "median_change_pct": -9.1,
+      "median_excluded": 790
+    }
+  },
+  "quarterly": {
+    "net_income_q": 180539043550367,
+    "net_income_q_prev": 78631805016685,
+    "change": "+129.6%",
+    "corps_matched": 2480,
+    "corps_dropped": 106,
+    "markets": {
+      "Y": {
+        "net_income_q": 181763422342894,
+        "net_income_q_prev": 74932698096684,
+        "change": "+142.6%",
+        "corps_matched": 778,
+        "corps_dropped": 15
+      },
+      "K": {
+        "net_income_q": -1224378792527,
+        "net_income_q_prev": 3699106920001,
+        "change": "-133.1%",
+        "corps_matched": 1702,
+        "corps_dropped": 91
+      }
+    }
+  },
+  "periods": [
+    {
+      "period": "2026-H1",
+      "year": 2026,
+      "reprt_code": "11012",
+      "period_end": "2026-06-30",
+      "corps_counted": 2513,
+      "corps_total": 2608,
+      "net_income_sum": 432778457707467,
+      "net_income_prev_sum": 118822728940932,
+      "change": "+264.2%",
+      "top_n": 2,
+      "top_share_pct": 58.5,
+      "ex_top_change": "+98.8%",
+      "up": 1644,
+      "down": 869,
+      "profit": 1706,
+      "loss": 807,
+      "median_change_pct": 21.8,
+      "median_excluded": 984,
+      "window_open": false,
+      "markets": {
+        "Y": {
+          "corps_counted": 787,
+          "net_income_sum": 421413852187268,
+          "net_income_prev_sum": 115506026567871,
+          "change": "+264.8%",
+          "top_share_pct": 60.1,
+          "ex_top_change": "+93.3%",
+          "up": 550,
+          "down": 237,
+          "profit": 635,
+          "loss": 152,
+          "median_change_pct": 28.6,
+          "median_excluded": 177
+        },
+        "K": {
+          "corps_counted": 1726,
+          "net_income_sum": 11364605520199,
+          "net_income_prev_sum": 3316702373061,
+          "change": "+242.6%",
+          "top_share_pct": 13.5,
+          "ex_top_change": "+262.8%",
+          "up": 1094,
+          "down": 632,
+          "profit": 1071,
+          "loss": 655,
+          "median_change_pct": 15.4,
+          "median_excluded": 807
+        }
+      },
+      "quarterly": {
+        "net_income_q": 270133691711389,
+        "net_income_q_prev": 53637249054444,
+        "change": "+403.6%",
+        "corps_matched": 2473,
+        "corps_dropped": 82,
+        "markets": {
+          "Y": {
+            "net_income_q": 264046620899521,
+            "net_income_q_prev": 52057098327303,
+            "change": "+407.2%",
+            "corps_matched": 782,
+            "corps_dropped": 11
+          },
+          "K": {
+            "net_income_q": 6087070811868,
+            "net_income_q_prev": 1580150727141,
+            "change": "+285.2%",
+            "corps_matched": 1691,
+            "corps_dropped": 71
+          }
+        }
+      }
+    },
+    {
+      "period": "2026-Q3",
+      "year": 2026,
+      "reprt_code": "11014",
+      "period_end": "2026-09-30",
+      "corps_counted": 2541,
+      "corps_total": 2632,
+      "net_income_sum": 613297872745857,
+      "net_income_prev_sum": 197506304046139,
+      "change": "+210.5%",
+      "top_n": 2,
+      "top_share_pct": 60,
+      "ex_top_change": "+70.0%",
+      "up": 1376,
+      "down": 1165,
+      "profit": 1596,
+      "loss": 945,
+      "median_change_pct": -3.1,
+      "median_excluded": 953,
+      "window_open": true,
+      "markets": {
+        "Y": {
+          "corps_counted": 782,
+          "net_income_sum": 603216659892246,
+          "net_income_prev_sum": 190473774385981,
+          "change": "+216.7%",
+          "top_share_pct": 61,
+          "ex_top_change": "+71.4%",
+          "up": 441,
+          "down": 341,
+          "profit": 604,
+          "loss": 178,
+          "median_change_pct": 3.9,
+          "median_excluded": 163
+        },
+        "K": {
+          "corps_counted": 1759,
+          "net_income_sum": 10081212853611,
+          "net_income_prev_sum": 7032529660158,
+          "change": "+43.4%",
+          "top_share_pct": 18.6,
+          "ex_top_change": "+45.0%",
+          "up": 935,
+          "down": 824,
+          "profit": 992,
+          "loss": 767,
+          "median_change_pct": -9.1,
+          "median_excluded": 790
+        }
+      },
+      "quarterly": {
+        "net_income_q": 180539043550367,
+        "net_income_q_prev": 78631805016685,
+        "change": "+129.6%",
+        "corps_matched": 2480,
+        "corps_dropped": 106,
+        "markets": {
+          "Y": {
+            "net_income_q": 181763422342894,
+            "net_income_q_prev": 74932698096684,
+            "change": "+142.6%",
+            "corps_matched": 778,
+            "corps_dropped": 15
+          },
+          "K": {
+            "net_income_q": -1224378792527,
+            "net_income_q_prev": 3699106920001,
+            "change": "-133.1%",
+            "corps_matched": 1702,
+            "corps_dropped": 91
+          }
+        }
+      }
+    }
+  ],
+  "basis": "reported net income, simple sum (listed parent and subsidiary both counted; non-controlling interests included). Market totals split by corp_cls (Y: KOSPI, K: KOSDAQ). A single quarter is this cumulative minus the previous cumulative of the same year (same company and same fs_div only).",
+  "currency": "KRW",
+  "fetched_at": "2026-12-08T03:31:38Z",
+  "_source": "OpenDART (Financial Supervisory Service)",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}

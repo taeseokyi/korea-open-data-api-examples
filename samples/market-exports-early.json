@@ -1,0 +1,164 @@
+{
+  "series": {
+    "exports_by_item": {
+      "columns": [
+        "Total",
+        "Semiconductors",
+        "Steel products",
+        "Passenger cars",
+        "Petroleum products",
+        "Wireless communication devices",
+        "Ships",
+        "Auto parts",
+        "Computer peripherals",
+        "Precision instruments",
+        "Home appliances"
+      ],
+      "rows": [
+        {
+          "month": "2026-11",
+          "span": "01-10",
+          "kind": "cumulative",
+          "working_days": 7.5,
+          "prev_working_days": 7,
+          "usd_thousand": [
+            33460308,
+            16632115,
+            1199035,
+            1474207,
+            2011716,
+            628536,
+            1074122,
+            501897,
+            1046054,
+            296063,
+            148105
+          ],
+          "daily_avg_usd_thousand": [
+            4461374.4,
+            2217615.3,
+            159871.3,
+            196560.9,
+            268228.8,
+            83804.8,
+            143216.3,
+            66919.6,
+            139473.9,
+            39475.1,
+            19747.3
+          ],
+          "yoy_pct": [
+            97.7,
+            302.4,
+            29.6,
+            -10.7,
+            87.4,
+            26.1,
+            52.9,
+            11.1,
+            215.2,
+            12.7,
+            -6.1
+          ]
+        },
+        {
+          "month": "2026-11",
+          "span": "11-20",
+          "kind": "interval",
+          "working_days": 8.5,
+          "prev_working_days": 8.5,
+          "usd_thousand": [
+            43939929,
+            21834028,
+            1658385,
+            2117603,
+            2114660,
+            694135,
+            1069699,
+            650333,
+            2619745,
+            362913,
+            225106
+          ],
+          "daily_avg_usd_thousand": [
+            5169403.4,
+            2568709.2,
+            195104.1,
+            249129.8,
+            248783.5,
+            81662.9,
+            125846.9,
+            76509.8,
+            308205.3,
+            42695.6,
+            26483.1
+          ],
+          "yoy_pct": [
+            94.2,
+            270.4,
+            19.7,
+            -6.4,
+            84.2,
+            24.5,
+            112.9,
+            4.5,
+            383.7,
+            -1.8,
+            17.6
+          ]
+        },
+        {
+          "month": "2026-11",
+          "span": "21-30",
+          "kind": "interval",
+          "working_days": 7,
+          "prev_working_days": 7,
+          "usd_thousand": [
+            44238319,
+            24706330,
+            1383603,
+            2293578,
+            2036113,
+            615823,
+            230447,
+            461388,
+            3606184,
+            296682,
+            158662
+          ],
+          "daily_avg_usd_thousand": [
+            6319759.9,
+            3529475.7,
+            197657.6,
+            327654,
+            290873.3,
+            87974.7,
+            32921,
+            65912.6,
+            515169.1,
+            42383.1,
+            22666
+          ],
+          "yoy_pct": [
+            98.1,
+            221.3,
+            12.4,
+            2.4,
+            74.9,
+            19.4,
+            -59.5,
+            6.5,
+            431.3,
+            -4.6,
+            1.4
+          ]
+        }
+      ]
+    }
+  },
+  "basis": "Korea Customs Service 10-day cumulative preliminary export and import values, in thousand US dollars. Working days count weekdays 1, Saturdays 0.5, Sundays and holidays 0, using the holiday table for 2015-2027. The second and third interval of a month (11-20, 21 to the last day) are the difference of cumulative figures; a span is written with both day numbers, so the last interval ends at that month's last day (21-28 to 21-31 depending on the month). Within a month rows run in ascending order, starting at 01-10. A daily average divides the interval by its working days. Year-on-year compares the same calendar interval a year earlier. When a month lies outside the holiday table range, working_days is null and so are the daily average and the year-on-year value derived from it. Numbers only, no financial-market values.",
+  "fetched_at": "2026-12-08T03:31:38Z",
+  "_source": "Korea Customs Service (data.go.kr)",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}

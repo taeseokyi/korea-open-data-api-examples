@@ -1,0 +1,154 @@
+{
+  "name": "Korea Open Data API",
+  "version": "v1",
+  "updated_at": "2026-12-08T03:31:38Z",
+  "counts": {
+    "companies": 30,
+    "disclosures": 630,
+    "macro_series": 15,
+    "earnings_periods": 8,
+    "disclosure_flow_weeks": 56,
+    "exports_quarters": 8,
+    "exports_early_series": 4
+  },
+  "macro": [
+    {
+      "key": "kr_bank_deposits",
+      "label": "Bank won-denominated deposits (total)",
+      "cycle": "M",
+      "path": "v1/macro/kr_bank_deposits.json",
+      "latest_date": "2026-09"
+    },
+    {
+      "key": "kr_base_rate",
+      "label": "Bank of Korea base rate",
+      "cycle": "D",
+      "path": "v1/macro/kr_base_rate.json",
+      "latest_date": "2026-12-05"
+    },
+    {
+      "key": "kr_call_rate",
+      "label": "Call rate (1-day, all trades)",
+      "cycle": "D",
+      "path": "v1/macro/kr_call_rate.json",
+      "latest_date": "2026-12-07"
+    },
+    {
+      "key": "kr_current_account",
+      "label": "Current account balance (seasonally adjusted)",
+      "cycle": "M",
+      "path": "v1/macro/kr_current_account.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_deposit_rate",
+      "label": "Bank deposit rate (new savings)",
+      "cycle": "M",
+      "path": "v1/macro/kr_deposit_rate.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_economic_sentiment",
+      "label": "Economic sentiment index (original)",
+      "cycle": "M",
+      "path": "v1/macro/kr_economic_sentiment.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_expected_inflation",
+      "label": "Expected inflation, next 12 months",
+      "cycle": "M",
+      "path": "v1/macro/kr_expected_inflation.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_export_value_index",
+      "label": "Export value index (total)",
+      "cycle": "M",
+      "path": "v1/macro/kr_export_value_index.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_fx_reserves",
+      "label": "Foreign exchange reserves (total)",
+      "cycle": "M",
+      "path": "v1/macro/kr_fx_reserves.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_goods_balance",
+      "label": "Goods balance (seasonally adjusted)",
+      "cycle": "M",
+      "path": "v1/macro/kr_goods_balance.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_gov_bond_10y",
+      "label": "Korea 10-year government bond yield",
+      "cycle": "D",
+      "path": "v1/macro/kr_gov_bond_10y.json",
+      "latest_date": "2026-12-07"
+    },
+    {
+      "key": "kr_lending_rate",
+      "label": "Bank lending rate (new loans, average)",
+      "cycle": "M",
+      "path": "v1/macro/kr_lending_rate.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_monetary_base",
+      "label": "Monetary base (end of period)",
+      "cycle": "M",
+      "path": "v1/macro/kr_monetary_base.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_ppi",
+      "label": "Producer price index (total)",
+      "cycle": "M",
+      "path": "v1/macro/kr_ppi.json",
+      "latest_date": "2026-10"
+    },
+    {
+      "key": "kr_terms_of_trade",
+      "label": "Net terms of trade index",
+      "cycle": "M",
+      "path": "v1/macro/kr_terms_of_trade.json",
+      "latest_date": "2026-10"
+    }
+  ],
+  "companies": [
+    {
+      "corp_code": "00102858",
+      "stock_code": "010130",
+      "name": "고려아연(주)",
+      "path": "v1/corp/00102858/"
+    },
+    {
+      "corp_code": "00120021",
+      "stock_code": "003550",
+      "name": "(주)LG",
+      "path": "v1/corp/00120021/"
+    },
+    {
+      "corp_code": "00126186",
+      "stock_code": "018260",
+      "name": "삼성에스디에스(주)",
+      "path": "v1/corp/00126186/"
+    }
+  ],
+  "endpoints": {
+    "catalog": "v1/index.json",
+    "disclosures": "v1/disclosures.json",
+    "company": "v1/corp/{corp_code}/{overview|disclosures|financials}.json",
+    "macro": "v1/macro/{series}.json",
+    "market_earnings": "v1/market/earnings.json",
+    "market_disclosure_flow": "v1/market/disclosure-flow.json",
+    "market_exports_vs_earnings": "v1/market/exports-vs-earnings.json",
+    "market_exports_early": "v1/market/exports-early.json"
+  },
+  "_source": "OpenDART (Financial Supervisory Service) and Source: ECOS, Bank of Korea",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}

@@ -1,0 +1,38 @@
+{
+  "series_key": "kr_base_rate",
+  "name": "Bank of Korea base rate",
+  "stat_code": "722Y001",
+  "item_code": "0101000",
+  "item_name": "한국은행 기준금리",
+  "unit": "연%",
+  "cycle": "D",
+  "latest": {
+    "date": "2026-12-05",
+    "value": 3.25
+  },
+  "series": [
+    {
+      "date": "2026-12-01",
+      "value": 3.25
+    },
+    {
+      "date": "2026-12-02",
+      "value": 3.25
+    },
+    {
+      "date": "2026-12-03",
+      "value": 3.25
+    },
+    {
+      "date": "2026-12-04",
+      "value": 3.25
+    },
+    {
+      "date": "2026-12-05",
+      "value": 3.25
+    }
+  ],
+  "_source": "Source: ECOS, Bank of Korea, 한국은행 기준금리",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}

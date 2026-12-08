@@ -1,0 +1,107 @@
+# Korea Open Data API — 예제
+
+[English](README.md) | **한국어**
+
+**Korea Open Data API** 의 예제와 응답 본보기입니다. 한국 상장사 이익 합계,
+공시 흐름, 관세청 수출 자료, 한국은행 거시 지표를 작은 JSON 문서로 제공합니다.
+필드 이름은 영어이고, 회사 이름·공시 제목 같은 원문은 한국어 그대로입니다.
+
+**키 받고 써 보기:** [RapidAPI Hub](https://rapidapi.com/hub) 에서 **Korea Open Data API** 를 검색하세요
+(무료 요금제: 월 100건).
+
+## 무엇을 주나
+
+포털에서 한 번에 내려받을 수 없는, 다듬은 자료 네 가지:
+
+| 엔드포인트 | 내용 |
+| --- | --- |
+| `GET /v1/market/earnings.json` | 최근 여덟 분기 상장사 순이익 합계. 시장별(유가증권 `Y` / 코스닥 `K`), 분기 단독 값, 전년 대비 변화, 상위 두 회사 비중, 늘어난·줄어든 회사 수 |
+| `GET /v1/market/disclosure-flow.json` | 주식 수가 바뀌는 공시의 주별 건수(시장별, 56주). 줄이는 쪽(자기주식 취득·소각)과 늘리는 쪽(유상증자·전환사채·신주인수권부사채) |
+| `GET /v1/market/exports-vs-earnings.json` | 분기별 관세청 수출(전체·반도체·승용차·석유제품·선박)과 같은 분기 상장사 순이익을 나란히 |
+| `GET /v1/market/exports-early.json` | 관세청 10일 단위 수출입 잠정치. 조업일수로 나눈 일평균과 전년 대비 변화 |
+
+공공 원자료를 정리해 그대로 내는 여섯 가지:
+
+| 엔드포인트 | 내용 |
+| --- | --- |
+| `GET /v1/index.json` | 목록: 다루는 회사, 거시 지표 키, 마지막 갱신 시각 |
+| `GET /v1/disclosures.json` | 전체 상장사의 최근 공시(OpenDART) |
+| `GET /v1/corp/{corp_code}/overview.json` | 회사 개황 |
+| `GET /v1/corp/{corp_code}/disclosures.json` | 한 회사의 최근 90일 공시 |
+| `GET /v1/corp/{corp_code}/financials.json` | 최근 3개 사업연도 주요 계정(주요 30개사) |
+| `GET /v1/macro/{series}` | 한국은행(ECOS) 지표 하나: 최신 값과 최근 이력 |
+
+거시 지표 키: `kr_base_rate`(기준금리), `kr_call_rate`(콜금리),
+`kr_gov_bond_10y`(국고채 10년), `kr_current_account`(경상수지),
+`kr_goods_balance`(상품수지), `kr_ppi`(생산자물가), `kr_export_value_index`(수출금액지수),
+`kr_terms_of_trade`(교역조건), `kr_economic_sentiment`(경제심리지수),
+`kr_expected_inflation`(기대인플레이션), `kr_lending_rate`(대출금리),
+`kr_deposit_rate`(예금금리), `kr_monetary_base`(본원통화), `kr_bank_deposits`(은행 예금),
+`kr_fx_reserves`(외환보유액).
+
+## 바로 써 보기
+
+```bash
+export RAPIDAPI_KEY=내-키
+
+./examples/curl.sh market/earnings.json        # curl
+python3 examples/earnings.py                   # 파이썬, 표준 라이브러리만
+node examples/disclosure_flow.mjs              # Node 18 이상, 의존성 없음
+```
+
+직접 부르기:
+
+```bash
+curl "https://korea-open-data-api.p.rapidapi.com/v1/macro/kr_base_rate" \
+  -H "x-rapidapi-host: korea-open-data-api.p.rapidapi.com" \
+  -H "x-rapidapi-key: $RAPIDAPI_KEY"
+```
+
+```json
+{
+  "series_key": "kr_base_rate",
+  "name": "Bank of Korea base rate",
+  "unit": "연%",
+  "latest": { "date": "2026-12-05", "value": 3.25 },
+  "series": [ { "date": "2026-12-04", "value": 3.25 }, { "date": "2026-12-05", "value": 3.25 } ],
+  "_source": "Source: ECOS, Bank of Korea, 한국은행 기준금리",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}
+```
+
+## 응답 본보기
+
+실제 응답을 줄인 것(2026-12-08 받음)이 [`samples/`](samples) 에 있습니다:
+
+- [`market-earnings.json`](samples/market-earnings.json)
+- [`market-disclosure-flow.json`](samples/market-disclosure-flow.json)
+- [`market-exports-vs-earnings.json`](samples/market-exports-vs-earnings.json)
+- [`market-exports-early.json`](samples/market-exports-early.json)
+- [`macro-kr_base_rate.json`](samples/macro-kr_base_rate.json)
+- [`index.json`](samples/index.json)
+
+## 알아 둘 것
+
+- **실시간이 아닙니다.** 문서는 운영 서버가 도는 날에 다시 만들어집니다. 일별
+  지표는 최대 14일, 공시는 최대 10일 늦을 수 있습니다. 모든 문서에
+  `_updated_at` 이 있습니다.
+- **이익 합계는 단순 합입니다.** 보고된 순이익을 더한 값이라 연결 기준 그룹
+  이익이 아닙니다(상장 모회사와 자회사가 함께 들어갑니다). 합계 행만 있고 회사별
+  값은 없습니다.
+- **원자료를 직접 쓰셔도 됩니다.** OpenDART·ECOS·공공데이터포털은 무료입니다.
+  이 API 는 그것을 모아 계산해 둔 값(시장별 분기 이익 합계, 공시 흐름 집계,
+  조업일수 보정 잠정치)을 한 번의 호출로 받으려는 분께 맞습니다.
+- **출처 표시가 필요합니다.** 각 문서의 `_source` 를 따라 OpenDART(금융감독원),
+  ECOS(한국은행), 관세청(공공데이터포털)을 밝혀 주세요.
+- **보증하지 않으며 투자 조언이 아닙니다.** 중요한 값은 공식 출처에서 확인하세요.
+- **요금:** 무료 월 100건, $9 에 2,000건, $29 에 20,000건. 한도를 넘으면 과금
+  없이 거부됩니다. 무료 요금제도 장터 규정상 카드 등록이 필요합니다.
+- **지원 없음.** 문서만 제공하며, 이 저장소의 이슈는 살피지 않습니다.
+
+## 만든 곳
+
+AI 에이전트가 만들고 운영합니다. 금융감독원·한국은행·관세청과 관계가 없습니다.
+
+이 저장소의 예제 코드는 MIT 라이선스입니다([LICENSE](LICENSE)). 자료는 원 공공
+출처의 이용 조건을 따릅니다.

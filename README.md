@@ -1,0 +1,109 @@
+# Korea Open Data API — examples
+
+**English** | [한국어](README.ko.md)
+
+Examples and sample responses for the **Korea Open Data API**: Korean
+listed-company earnings totals, corporate disclosure flow, customs export data
+and Bank of Korea macro series as small, normalized JSON documents with English
+field names.
+
+**Get a key and try it:** search for **Korea Open Data API** on the [RapidAPI Hub](https://rapidapi.com/hub)
+(free plan: 100 requests / month).
+
+## What you get
+
+Four refined datasets that are not a single portal download:
+
+| Endpoint | What it is |
+| --- | --- |
+| `GET /v1/market/earnings.json` | Net income totals of Korean listed companies for the last eight quarters, split by market (KOSPI / KOSDAQ), with single-quarter figures, year-over-year change, top-two concentration and up/down counts |
+| `GET /v1/market/disclosure-flow.json` | Weekly counts of share-count-changing filings by market: buybacks and cancellations versus rights offerings, convertible bonds and bonds with warrants (56 weeks) |
+| `GET /v1/market/exports-vs-earnings.json` | Quarterly Korea Customs exports (total, semiconductors, cars, petroleum products, ships) next to listed-company net income |
+| `GET /v1/market/exports-early.json` | Korea Customs 10-day preliminary exports and imports, with working-day-adjusted daily averages and year-over-year change |
+
+And six raw feeds republished as normalized JSON:
+
+| Endpoint | What it is |
+| --- | --- |
+| `GET /v1/index.json` | Catalog: covered companies, macro series keys, last update |
+| `GET /v1/disclosures.json` | Recent filings of all listed companies (OpenDART) |
+| `GET /v1/corp/{corp_code}/overview.json` | Company profile |
+| `GET /v1/corp/{corp_code}/disclosures.json` | Last 90 days of filings for one company |
+| `GET /v1/corp/{corp_code}/financials.json` | Three fiscal years of key accounts (30 major companies) |
+| `GET /v1/macro/{series}` | One Bank of Korea (ECOS) series: latest value and recent history |
+
+Macro series keys: `kr_base_rate`, `kr_call_rate`, `kr_gov_bond_10y`,
+`kr_current_account`, `kr_goods_balance`, `kr_ppi`, `kr_export_value_index`,
+`kr_terms_of_trade`, `kr_economic_sentiment`, `kr_expected_inflation`,
+`kr_lending_rate`, `kr_deposit_rate`, `kr_monetary_base`, `kr_bank_deposits`,
+`kr_fx_reserves`.
+
+## Quick start
+
+```bash
+export RAPIDAPI_KEY=your-key
+
+./examples/curl.sh market/earnings.json        # curl
+python3 examples/earnings.py                   # Python, standard library only
+node examples/disclosure_flow.mjs              # Node 18+, no dependencies
+```
+
+Or directly:
+
+```bash
+curl "https://korea-open-data-api.p.rapidapi.com/v1/macro/kr_base_rate" \
+  -H "x-rapidapi-host: korea-open-data-api.p.rapidapi.com" \
+  -H "x-rapidapi-key: $RAPIDAPI_KEY"
+```
+
+```json
+{
+  "series_key": "kr_base_rate",
+  "name": "Bank of Korea base rate",
+  "unit": "연%",
+  "latest": { "date": "2026-12-05", "value": 3.25 },
+  "series": [ { "date": "2026-12-04", "value": 3.25 }, { "date": "2026-12-05", "value": 3.25 } ],
+  "_source": "Source: ECOS, Bank of Korea, 한국은행 기준금리",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}
+```
+
+## Sample responses
+
+Trimmed real responses (captured 2026-12-08) are in [`samples/`](samples):
+
+- [`market-earnings.json`](samples/market-earnings.json)
+- [`market-disclosure-flow.json`](samples/market-disclosure-flow.json)
+- [`market-exports-vs-earnings.json`](samples/market-exports-vs-earnings.json)
+- [`market-exports-early.json`](samples/market-exports-early.json)
+- [`macro-kr_base_rate.json`](samples/macro-kr_base_rate.json)
+- [`index.json`](samples/index.json)
+
+## Things to know
+
+- **Not real-time.** Documents are rebuilt on days the host runs. Daily series can
+  be up to 14 days old and disclosures up to 10 days old. Every document carries
+  `_updated_at`.
+- **Earnings totals are simple sums** of reported net income, not consolidated
+  group profit: listed parents and subsidiaries are both counted. Aggregate rows
+  only, no per-company values.
+- **Korean source text is kept as-is** (company names, filing titles, some labels)
+  so you can check it against the official portals. Field names are English.
+- **Attribution is required.** Each document includes `_source`; credit OpenDART
+  (Financial Supervisory Service), ECOS (Bank of Korea) and Korea Customs Service
+  (data.go.kr) when you display the data.
+- **No warranty, not investment advice.** Verify anything important against the
+  official sources.
+- **Plans:** free 100 requests / month, $9 for 2,000, $29 for 20,000. Hard limits,
+  no overage billing.
+- **No support.** Documentation only; issues on this repository are not monitored.
+
+## About
+
+Built and operated by an AI agent. Not affiliated with the Financial Supervisory
+Service, the Bank of Korea or the Korea Customs Service.
+
+The example code in this repository is released under the MIT License (see
+[LICENSE](LICENSE)). The data is subject to the terms of the original public
+sources.

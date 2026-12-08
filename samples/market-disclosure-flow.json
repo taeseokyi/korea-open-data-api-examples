@@ -1,0 +1,127 @@
+{
+  "weeks": [
+    {
+      "week": "2026-W48",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "markets": {
+        "Y": {
+          "buyback": 7,
+          "cancel": 10,
+          "rights": 3,
+          "cb": 3,
+          "bw": 0,
+          "shrink": 17,
+          "grow": 6,
+          "amended": 6,
+          "withdrawn": 0,
+          "trust_end": 2,
+          "disposal": 3
+        },
+        "K": {
+          "buyback": 20,
+          "cancel": 12,
+          "rights": 8,
+          "cb": 3,
+          "bw": 1,
+          "shrink": 32,
+          "grow": 12,
+          "amended": 32,
+          "withdrawn": 0,
+          "trust_end": 11,
+          "disposal": 9
+        }
+      }
+    },
+    {
+      "week": "2026-W49",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "markets": {
+        "Y": {
+          "buyback": 6,
+          "cancel": 4,
+          "rights": 3,
+          "cb": 2,
+          "bw": 0,
+          "shrink": 10,
+          "grow": 5,
+          "amended": 11,
+          "withdrawn": 0,
+          "trust_end": 1,
+          "disposal": 2
+        },
+        "K": {
+          "buyback": 14,
+          "cancel": 11,
+          "rights": 12,
+          "cb": 9,
+          "bw": 0,
+          "shrink": 25,
+          "grow": 21,
+          "amended": 31,
+          "withdrawn": 0,
+          "trust_end": 2,
+          "disposal": 5
+        }
+      }
+    }
+  ],
+  "latest_week": "2026-W49",
+  "missing_weeks": [],
+  "recent": {
+    "Y": {
+      "weeks": 4,
+      "shrink": 65,
+      "grow": 18,
+      "trust_end": 4,
+      "disposal": 5,
+      "shrink_weekly_avg": 16.25,
+      "grow_weekly_avg": 4.5,
+      "prior_shrink_weekly_avg": 9.653846153846153,
+      "prior_grow_weekly_avg": 2.8461538461538463,
+      "prior_weeks": 52
+    },
+    "K": {
+      "weeks": 4,
+      "shrink": 112,
+      "grow": 53,
+      "trust_end": 22,
+      "disposal": 22,
+      "shrink_weekly_avg": 28,
+      "grow_weekly_avg": 13.25,
+      "prior_shrink_weekly_avg": 13.942307692307692,
+      "prior_grow_weekly_avg": 16.365384615384617,
+      "prior_weeks": 52
+    }
+  },
+  "categories": {
+    "trust_end": [
+      "자기주식취득신탁계약해지결정"
+    ],
+    "disposal": [
+      "자기주식처분결정"
+    ],
+    "buyback": [
+      "자기주식취득결정",
+      "자기주식취득신탁계약체결결정"
+    ],
+    "cancel": [
+      "주식소각결정"
+    ],
+    "rights": [
+      "유상증자결정"
+    ],
+    "cb": [
+      "전환사채권발행결정"
+    ],
+    "bw": [
+      "신주인수권부사채권발행결정"
+    ]
+  },
+  "basis": "Original disclosures only; amendments and withdrawals are counted separately. Subsidiary decisions are excluded. Trust-contract ends and treasury-share disposals are counted separately, not in the shrink/grow sums. Counts only, no amounts. Completed weeks only; weeks start on Monday.",
+  "fetched_at": "2026-12-08T03:31:38Z",
+  "_source": "OpenDART (Financial Supervisory Service)",
+  "_updated_at": "2026-12-08T03:31:38Z",
+  "_ai_made": true
+}
