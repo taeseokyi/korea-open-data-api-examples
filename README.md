@@ -7,7 +7,7 @@ listed-company earnings totals, corporate disclosure flow, customs export data
 and Bank of Korea macro series as small, normalized JSON documents with English
 field names.
 
-**Get a key and try it:** search for **Korea Open Data API** on the [RapidAPI Hub](https://rapidapi.com/hub)
+**Get a key and try it:** [Korea Open Data API on RapidAPI](https://rapidapi.com/korea-open-data-korea-open-data-default/api/korea-open-data-api)
 (free plan: 100 requests / month).
 
 ## What you get
