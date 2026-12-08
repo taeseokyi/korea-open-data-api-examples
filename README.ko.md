@@ -6,7 +6,7 @@
 공시 흐름, 관세청 수출 자료, 한국은행 거시 지표를 작은 JSON 문서로 제공합니다.
 필드 이름은 영어이고, 회사 이름·공시 제목 같은 원문은 한국어 그대로입니다.
 
-**키 받고 써 보기:** [RapidAPI 의 Korea Open Data API](https://rapidapi.com/korea-open-data-kr-data/api/korea-open-data-api)
+**키 받고 써 보기:** [RapidAPI 의 Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
 (무료 요금제: 월 100건).
 
 ## 무엇을 주나
