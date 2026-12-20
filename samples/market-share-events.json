@@ -1,0 +1,321 @@
+{
+  "window_days": 180,
+  "from": "2026-06-23",
+  "to": "2026-12-19",
+  "summary": {
+    "by_kind": {
+      "rights": {
+        "Y": 47,
+        "K": 248
+      },
+      "bonus": {
+        "Y": 6,
+        "K": 17
+      },
+      "rights_bonus": {
+        "Y": 0,
+        "K": 1
+      },
+      "reduction": {
+        "Y": 7,
+        "K": 16
+      },
+      "cb": {
+        "Y": 34,
+        "K": 159
+      },
+      "bw": {
+        "Y": 2,
+        "K": 3
+      },
+      "buyback": {
+        "Y": 82,
+        "K": 108
+      },
+      "disposal": {
+        "Y": 50,
+        "K": 87
+      }
+    },
+    "by_market": {
+      "Y": 228,
+      "K": 639
+    },
+    "dilution_over_10pct": 272,
+    "withdrawn": 0,
+    "unmatched_amendments": 432
+  },
+  "kinds": [
+    {
+      "key": "rights",
+      "label": "유상증자 결정"
+    },
+    {
+      "key": "bonus",
+      "label": "무상증자 결정"
+    },
+    {
+      "key": "rights_bonus",
+      "label": "유무상증자 결정"
+    },
+    {
+      "key": "reduction",
+      "label": "감자 결정"
+    },
+    {
+      "key": "cb",
+      "label": "전환사채권 발행결정"
+    },
+    {
+      "key": "bw",
+      "label": "신주인수권부사채권 발행결정"
+    },
+    {
+      "key": "buyback",
+      "label": "자기주식 취득 결정"
+    },
+    {
+      "key": "disposal",
+      "label": "자기주식 처분 결정"
+    }
+  ],
+  "events": [
+    {
+      "corp_code": "00369569",
+      "stock_code": "050090",
+      "corp_name": "비케이홀딩스",
+      "market": "K",
+      "kind": "cb",
+      "kind_label": "전환사채권 발행결정",
+      "decision_date": "2026-12-18",
+      "rcept_dt": "2026-12-18",
+      "first_rcept_dt": "2026-12-18",
+      "rcept_no": "20261218000480",
+      "revisions": 0,
+      "withdrawn": false,
+      "shares": 1302567,
+      "shares_before": null,
+      "pct_of_shares": 14.72,
+      "pct_source": "reported",
+      "amount": 3500000000,
+      "method": "사모",
+      "fund_uses": [
+        {
+          "use": "facility",
+          "amount": 3500000000,
+          "pct": 100
+        }
+      ],
+      "reasons": {
+        "shares_before": "이 종류에는 기존 주식 수 칸이 없다"
+      }
+    },
+    {
+      "corp_code": "00626011",
+      "stock_code": "119830",
+      "corp_name": "아이텍",
+      "market": "K",
+      "kind": "rights",
+      "kind_label": "유상증자 결정",
+      "decision_date": null,
+      "rcept_dt": "2026-12-18",
+      "first_rcept_dt": "2026-12-18",
+      "rcept_no": "20261218000469",
+      "revisions": 0,
+      "withdrawn": false,
+      "shares": 28436000,
+      "shares_before": 26746684,
+      "pct_of_shares": 106.32,
+      "pct_source": "computed",
+      "amount": 89999940000,
+      "method": "주주배정·일반공모",
+      "fund_uses": [
+        {
+          "use": "operating",
+          "amount": 89999940000,
+          "pct": 100
+        }
+      ],
+      "reasons": {
+        "decision_date": "이 종류에는 결정일 칸이 없다"
+      }
+    },
+    {
+      "corp_code": "01181807",
+      "stock_code": "308100",
+      "corp_name": "형지글로벌",
+      "market": "K",
+      "kind": "reduction",
+      "kind_label": "감자 결정",
+      "decision_date": "2026-12-18",
+      "rcept_dt": "2026-12-18",
+      "first_rcept_dt": "2026-12-18",
+      "rcept_no": "20261218000459",
+      "revisions": 0,
+      "withdrawn": false,
+      "shares": 23237999,
+      "shares_before": 25819998,
+      "pct_of_shares": 90,
+      "pct_source": "reported",
+      "amount": null,
+      "method": "무상병합",
+      "fund_uses": null,
+      "reasons": {
+        "amount": "이 종류에는 금액 칸이 없다",
+        "fund_uses": "이 종류에는 자금 쓰임 칸이 없다"
+      }
+    },
+    {
+      "corp_code": "00120924",
+      "stock_code": "005990",
+      "corp_name": "매일홀딩스",
+      "market": "K",
+      "kind": "disposal",
+      "kind_label": "자기주식 처분 결정",
+      "decision_date": "2026-12-18",
+      "rcept_dt": "2026-12-18",
+      "first_rcept_dt": "2026-12-18",
+      "rcept_no": "20261218000347",
+      "revisions": 0,
+      "withdrawn": false,
+      "shares": 21415,
+      "shares_before": null,
+      "pct_of_shares": null,
+      "pct_source": null,
+      "amount": 223786750,
+      "method": null,
+      "fund_uses": null,
+      "reasons": {
+        "shares_before": "이 종류에는 기존 주식 수 칸이 없다",
+        "pct_of_shares": "기존 주식 수를 알 수 없다",
+        "method": "이 종류에는 방식 칸이 없다",
+        "fund_uses": "이 종류에는 자금 쓰임 칸이 없다"
+      }
+    },
+    {
+      "corp_code": "00296290",
+      "stock_code": "039490",
+      "corp_name": "키움증권",
+      "market": "Y",
+      "kind": "buyback",
+      "kind_label": "자기주식 취득 결정",
+      "decision_date": "2026-12-17",
+      "rcept_dt": "2026-12-17",
+      "first_rcept_dt": "2026-12-17",
+      "rcept_no": "20261217000343",
+      "revisions": 0,
+      "withdrawn": false,
+      "shares": 100000,
+      "shares_before": null,
+      "pct_of_shares": null,
+      "pct_source": null,
+      "amount": 22400000000,
+      "method": "장내매수",
+      "fund_uses": null,
+      "reasons": {
+        "shares_before": "이 종류에는 기존 주식 수 칸이 없다",
+        "pct_of_shares": "기존 주식 수를 알 수 없다",
+        "fund_uses": "이 종류에는 자금 쓰임 칸이 없다"
+      }
+    },
+    {
+      "corp_code": "00765897",
+      "stock_code": "448900",
+      "corp_name": "한국피아이엠",
+      "market": "K",
+      "kind": "bonus",
+      "kind_label": "무상증자 결정",
+      "decision_date": "2026-12-16",
+      "rcept_dt": "2026-12-16",
+      "first_rcept_dt": "2026-12-16",
+      "rcept_no": "20261216000206",
+      "revisions": 0,
+      "withdrawn": false,
+      "shares": 12148914,
+      "shares_before": 6074457,
+      "pct_of_shares": 200,
+      "pct_source": "computed",
+      "amount": null,
+      "method": null,
+      "fund_uses": null,
+      "reasons": {
+        "amount": "이 종류에는 금액 칸이 없다",
+        "method": "이 종류에는 방식 칸이 없다",
+        "fund_uses": "이 종류에는 자금 쓰임 칸이 없다"
+      }
+    },
+    {
+      "corp_code": "01095722",
+      "stock_code": "222800",
+      "corp_name": "심텍",
+      "market": "K",
+      "kind": "bw",
+      "kind_label": "신주인수권부사채권 발행결정",
+      "decision_date": "2026-11-26",
+      "rcept_dt": "2026-11-26",
+      "first_rcept_dt": "2026-11-26",
+      "rcept_no": "20261126000721",
+      "revisions": 0,
+      "withdrawn": false,
+      "shares": 1409906,
+      "shares_before": null,
+      "pct_of_shares": 3.54,
+      "pct_source": "reported",
+      "amount": 150000000000,
+      "method": "사모",
+      "fund_uses": [
+        {
+          "use": "facility",
+          "amount": 150000000000,
+          "pct": 100
+        }
+      ],
+      "reasons": {
+        "shares_before": "이 종류에는 기존 주식 수 칸이 없다"
+      }
+    },
+    {
+      "corp_code": "01181515",
+      "stock_code": "290650",
+      "corp_name": "엘앤씨바이오",
+      "market": "K",
+      "kind": "rights_bonus",
+      "kind_label": "유무상증자 결정",
+      "decision_date": "2026-07-31",
+      "rcept_dt": "2026-10-12",
+      "first_rcept_dt": "2026-07-31",
+      "rcept_no": "20261012000188",
+      "revisions": 2,
+      "withdrawn": false,
+      "shares": 34137464,
+      "shares_before": 26969704,
+      "pct_of_shares": 126.58,
+      "pct_source": "computed",
+      "amount": 144670000000,
+      "method": "주주배정·일반공모",
+      "fund_uses": [
+        {
+          "use": "facility",
+          "amount": 105000000000,
+          "pct": 72.6
+        },
+        {
+          "use": "operating",
+          "amount": 24670000000,
+          "pct": 17.1
+        },
+        {
+          "use": "debt_repay",
+          "amount": 15000000000,
+          "pct": 10.4
+        }
+      ],
+      "reasons": {}
+    }
+  ],
+  "basis": "Stock-count change decisions from OpenDART major-issue reports for KOSPI (Y) and KOSDAQ (K) companies, counted by receipt date over the last 180 days. Rights, bonus, rights-plus-bonus, reduction, convertible bond, bond-with-warrant, treasury-share acquisition and treasury-share disposal decisions are counted separately. Amendments of the same company, kind and decision date are grouped into one event and the latest receipt's values are used; withdrawn events are flagged, and amendments with no matching original are counted separately. pct_of_shares is the reported ratio, or new shares divided by shares before the decision; for convertible bonds and bonds with warrants it assumes all shares are converted. Null fields carry their reason in reasons. No prices or returns.",
+  "fetched_at": "2026-12-19T04:33:25Z",
+  "_source": "OpenDART (Financial Supervisory Service)",
+  "_updated_at": "2026-12-19T04:33:25Z",
+  "_ai_made": true
+}

@@ -11,7 +11,7 @@
 
 ## 무엇을 주나
 
-포털에서 한 번에 내려받을 수 없는, 다듬은 자료 네 가지:
+포털에서 한 번에 내려받을 수 없는, 다듬은 자료 다섯 가지:
 
 | 엔드포인트 | 내용 |
 | --- | --- |
@@ -19,6 +19,7 @@
 | `GET /v1/market/disclosure-flow.json` | 주식 수가 바뀌는 공시의 주별 건수(시장별, 56주). 줄이는 쪽(자기주식 취득·소각)과 늘리는 쪽(유상증자·전환사채·신주인수권부사채) |
 | `GET /v1/market/exports-vs-earnings.json` | 분기별 관세청 수출(전체·반도체·승용차·석유제품·선박)과 같은 분기 상장사 순이익을 나란히 |
 | `GET /v1/market/exports-early.json` | 관세청 10일 단위 수출입 잠정치. 조업일수로 나눈 일평균과 전년 대비 변화 |
+| `GET /v1/market/share-events.json`<br>`GET /v1/corp/{corp_code}/share-events.json` | 최근 180일의 주식 수 변화 결정(유상·무상증자, 감자, 전환사채, 신주인수권부사채, 자기주식 취득·처분)을 결정마다 한 줄로. 정정 공시를 한 건으로 묶고, 기존 주식 대비 크기(%)·금액·방식·자금 쓰임을 함께. 시장 전체 또는 한 회사 |
 
 공공 원자료를 정리해 그대로 내는 여섯 가지:
 
@@ -72,12 +73,13 @@ curl "https://korea-open-data-api.p.rapidapi.com/v1/macro/kr_base_rate" \
 
 ## 응답 본보기
 
-실제 응답을 줄인 것(2026-12-08 받음)이 [`samples/`](samples) 에 있습니다:
+실제 응답을 줄인 것(2026-12-08 받음. 주식 수 변화는 2026-12-20, 종류마다 한 건)이 [`samples/`](samples) 에 있습니다:
 
 - [`market-earnings.json`](samples/market-earnings.json)
 - [`market-disclosure-flow.json`](samples/market-disclosure-flow.json)
 - [`market-exports-vs-earnings.json`](samples/market-exports-vs-earnings.json)
 - [`market-exports-early.json`](samples/market-exports-early.json)
+- [`market-share-events.json`](samples/market-share-events.json)
 - [`macro-kr_base_rate.json`](samples/macro-kr_base_rate.json)
 - [`index.json`](samples/index.json)
 

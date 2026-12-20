@@ -12,7 +12,7 @@ field names.
 
 ## What you get
 
-Four refined datasets that are not a single portal download:
+Five refined datasets that are not a single portal download:
 
 | Endpoint | What it is |
 | --- | --- |
@@ -20,6 +20,7 @@ Four refined datasets that are not a single portal download:
 | `GET /v1/market/disclosure-flow.json` | Weekly counts of share-count-changing filings by market: buybacks and cancellations versus rights offerings, convertible bonds and bonds with warrants (56 weeks) |
 | `GET /v1/market/exports-vs-earnings.json` | Quarterly Korea Customs exports (total, semiconductors, cars, petroleum products, ships) next to listed-company net income |
 | `GET /v1/market/exports-early.json` | Korea Customs 10-day preliminary exports and imports, with working-day-adjusted daily averages and year-over-year change |
+| `GET /v1/market/share-events.json`<br>`GET /v1/corp/{corp_code}/share-events.json` | Stock-count change decisions over the last 180 days (rights and bonus issues, capital reductions, convertible bonds, bonds with warrants, buybacks and disposals), one row per decision: amendments merged into a single event, size as a percentage of shares outstanding, amount, method and use of funds. Market-wide or for one company |
 
 And six raw feeds republished as normalized JSON:
 
@@ -71,12 +72,13 @@ curl "https://korea-open-data-api.p.rapidapi.com/v1/macro/kr_base_rate" \
 
 ## Sample responses
 
-Trimmed real responses (captured 2026-12-08) are in [`samples/`](samples):
+Trimmed real responses (captured 2026-12-08; share events 2026-12-20, one event per kind) are in [`samples/`](samples):
 
 - [`market-earnings.json`](samples/market-earnings.json)
 - [`market-disclosure-flow.json`](samples/market-disclosure-flow.json)
 - [`market-exports-vs-earnings.json`](samples/market-exports-vs-earnings.json)
 - [`market-exports-early.json`](samples/market-exports-early.json)
+- [`market-share-events.json`](samples/market-share-events.json)
 - [`macro-kr_base_rate.json`](samples/macro-kr_base_rate.json)
 - [`index.json`](samples/index.json)
 
