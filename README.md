@@ -10,6 +10,14 @@ field names.
 **Get a key and try it:** [Korea Open Data API on RapidAPI](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
 (free plan: 100 requests / month).
 
+## This week in Korean share counts
+
+[`digest/latest.md`](digest/latest.md) is rebuilt every day from the API: the
+largest rights issues, convertible bonds, buybacks and treasury-share disposals
+filed by KOSPI and KOSDAQ companies in the last seven days, amendments merged,
+with size as a percentage of shares outstanding. Past weeks are kept in
+[`digest/`](digest).
+
 ## What you get
 
 Five refined datasets that are not a single portal download:

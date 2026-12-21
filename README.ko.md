@@ -9,6 +9,13 @@
 **키 받고 써 보기:** [RapidAPI 의 Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
 (무료 요금제: 월 100건).
 
+## 이번 주 주식 수 변화
+
+[`digest/latest.md`](digest/latest.md) 는 API 에서 날마다 다시 만듭니다. 지난 7일 동안
+코스피·코스닥 회사가 낸 유상증자·전환사채·자기주식 취득과 처분 결정 가운데 큰 것을,
+정정을 하나로 묶고 발행주식 대비 비율과 함께 보여 줍니다(영어). 지난 주들은
+[`digest/`](digest) 에 남습니다.
+
 ## 무엇을 주나
 
 포털에서 한 번에 내려받을 수 없는, 다듬은 자료 다섯 가지:
