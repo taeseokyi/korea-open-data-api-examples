@@ -2,13 +2,37 @@
 
 **English** | [한국어](README.ko.md)
 
-Examples and sample responses for the **Korea Open Data API**: Korean
-listed-company earnings totals, corporate disclosure flow, customs export data
-and Bank of Korea macro series as small, normalized JSON documents with English
-field names.
+Examples and sample responses for the **Korea Open Data API**: **Korea
+semiconductor exports every 10 days**, plus listed-company earnings totals,
+corporate disclosure flow and Bank of Korea macro series, as small, normalized
+JSON documents with English field names.
 
 **Get a key and try it:** [Korea Open Data API on RapidAPI](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
 (free plan: 100 requests / month).
+
+## Korea semiconductor exports, every 10 days
+
+The Korea Customs Service publishes preliminary trade values for the 1st-10th,
+1st-20th and the full month. `GET /v1/market/exports-early.json` returns the
+latest 13 months split into 10-day intervals, with working-day-adjusted daily
+averages and year-over-year change, semiconductors next to nine other items.
+
+| First 20 days of | Semiconductor exports (US$ bn) | Share of total exports | Year over year |
+| --- | ---: | ---: | ---: |
+| 2025-12 | 11.6 | 27.1% | +42% |
+| 2026-03 | 18.7 | 34.4% | +164% |
+| 2026-06 | 25.5 | 41.3% | +188% |
+| 2026-09 | 34.1 | 47.7% | +259% |
+| 2026-12 | 39.3 | 49.8% | +237% |
+
+Preliminary values from the Korea Customs Service (data.go.kr), read on
+2026-12-29 and subject to revision. "Semiconductors" is the Customs Service's
+grouped item and does not separate memory from other chips. This is a record of
+trade values, not a forecast.
+
+```bash
+./examples/curl.sh market/exports-early.json
+```
 
 ## This week in Korean share counts
 
