@@ -2,7 +2,7 @@
 
 Decisions by KOSPI and KOSDAQ companies that change the number of shares, first filed in the last 7 days. Amendments are merged into the original decision, withdrawn decisions are left out. Source: OpenDART (Financial Supervisory Service). Facts from filings only: no prices, no returns, not investment advice.
 
-Generated from the [Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api) (`GET /v1/market/share-events.json`), data as of 2026-12-28.
+Generated from the [Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api) (`GET /v1/market/share-events.json`), data as of 2026-12-29.
 
 ## Counts
 
@@ -14,7 +14,7 @@ Generated from the [Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/
 | Convertible bond | 1 | 5 | 10.8 |
 | Bond with warrants | 0 | 2 | 0.2 |
 | Buyback | 0 | 2 | 7.8 |
-| Treasury disposal | 3 | 7 | 10.0 |
+| Treasury disposal | 3 | 9 | 10.0 |
 
 ## Largest potential dilution
 
@@ -51,12 +51,12 @@ New shares as a percentage of shares outstanding. Convertible bonds and bonds wi
 | 한화솔루션 (009830) | KOSPI | 11.6 bn | n/a | 2026-12-23 |
 | 삼목에스폼 (018310) | KOSDAQ | 2.4 bn | n/a | 2026-12-28 |
 | SK증권 (001510) | KOSPI | 1.9 bn | n/a | 2026-12-23 |
+| 에스넷 (038680) | KOSDAQ | 1.4 bn | n/a | 2026-12-29 |
+| 코위버 (056360) | KOSDAQ | 829 mn | n/a | 2026-12-29 |
 | 나노신소재 (121600) | KOSDAQ | 727 mn | n/a | 2026-12-28 |
 | 엠플러스 (259630) | KOSDAQ | 273 mn | n/a | 2026-12-28 |
 | 헥토이노베이션 (214180) | KOSDAQ | 255 mn | n/a | 2026-12-23 |
 | 헥토파이낸셜 (234340) | KOSDAQ | 219 mn | n/a | 2026-12-23 |
-| 에프에스티 (036810) | KOSDAQ | 72 mn | n/a | 2026-12-24 |
-| 대양전기공업 (108380) | KOSDAQ | 9 mn | n/a | 2026-12-23 |
 
 ## Get the full data
 
