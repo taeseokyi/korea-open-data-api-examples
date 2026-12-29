@@ -34,6 +34,16 @@ trade values, not a forecast.
 ./examples/curl.sh market/exports-early.json
 ```
 
+**History since 2016.** `GET /v1/market/semiconductor-exports.json` returns every
+10-day span since January 2016 as flat rows, oldest first: the semiconductor
+value, its working-day-adjusted daily average and year-over-year change, total
+exports and the semiconductor share. Values are the latest published ones, not
+the first release of each date, so the history is not point-in-time.
+
+```bash
+./examples/curl.sh market/semiconductor-exports.json
+```
+
 ## This week in Korean share counts
 
 [`digest/latest.md`](digest/latest.md) is rebuilt every day from the API: the
@@ -44,7 +54,7 @@ with size as a percentage of shares outstanding. Past weeks are kept in
 
 ## What you get
 
-Five refined datasets that are not a single portal download:
+Six refined datasets that are not a single portal download:
 
 | Endpoint | What it is |
 | --- | --- |
@@ -52,6 +62,7 @@ Five refined datasets that are not a single portal download:
 | `GET /v1/market/disclosure-flow.json` | Weekly counts of share-count-changing filings by market: buybacks and cancellations versus rights offerings, convertible bonds and bonds with warrants (56 weeks) |
 | `GET /v1/market/exports-vs-earnings.json` | Quarterly Korea Customs exports (total, semiconductors, cars, petroleum products, ships) next to listed-company net income |
 | `GET /v1/market/exports-early.json` | Korea Customs 10-day preliminary exports and imports, with working-day-adjusted daily averages and year-over-year change |
+| `GET /v1/market/semiconductor-exports.json` | Semiconductor and total exports for every 10-day span since January 2016, with daily averages, year-over-year change and share |
 | `GET /v1/market/share-events.json`<br>`GET /v1/corp/{corp_code}/share-events.json` | Stock-count change decisions over the last 180 days (rights and bonus issues, capital reductions, convertible bonds, bonds with warrants, buybacks and disposals), one row per decision: amendments merged into a single event, size as a percentage of shares outstanding, amount, method and use of funds. Market-wide or for one company |
 
 And six raw feeds republished as normalized JSON:
