@@ -35,6 +35,9 @@
 ./examples/curl.sh market/semiconductor-exports.json
 ```
 
+[`digest/semiconductor-exports.md`](digest/semiconductor-exports.md) 는 가장 최근 발표를 표로
+정리한 쪽이고, 관세청이 새 값을 낼 때마다 다시 만듭니다(영어).
+
 ## 이번 주 주식 수 변화
 
 [`digest/latest.md`](digest/latest.md) 는 API 에서 날마다 다시 만듭니다. 지난 7일 동안

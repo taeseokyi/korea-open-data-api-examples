@@ -44,6 +44,9 @@ the first release of each date, so the history is not point-in-time.
 ./examples/curl.sh market/semiconductor-exports.json
 ```
 
+[`digest/semiconductor-exports.md`](digest/semiconductor-exports.md) is a readable
+page of the latest release, rebuilt when the Customs Service publishes a new value.
+
 ## This week in Korean share counts
 
 [`digest/latest.md`](digest/latest.md) is rebuilt every day from the API: the
