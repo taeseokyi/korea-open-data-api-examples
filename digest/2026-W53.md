@@ -1,20 +1,20 @@
-# Korea share-count watch: 2026-12-25 to 2026-12-31
+# Korea share-count watch: 2026-12-26 to 2027-01-01
 
 Decisions by KOSPI and KOSDAQ companies that change the number of shares, first filed in the last 7 days. Amendments are merged into the original decision, withdrawn decisions are left out. Source: OpenDART (Financial Supervisory Service). Facts from filings only: no prices, no returns, not investment advice.
 
-Generated from the [Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api) (`GET /v1/market/share-events.json`), data as of 2026-12-30.
+Generated from the [Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api) (`GET /v1/market/share-events.json`), data as of 2026-12-31.
 
 ## Counts
 
 | Kind | KOSPI | KOSDAQ | Prior 4-week weekly average |
 | --- | ---: | ---: | ---: |
-| Rights issue | 2 | 1 | 15.2 |
+| Rights issue | 2 | 1 | 14.0 |
 | Bonus issue | 0 | 1 | 1.5 |
 | Capital reduction | 0 | 1 | 0.5 |
-| Convertible bond | 1 | 1 | 11.0 |
+| Convertible bond | 1 | 1 | 10.5 |
 | Bond with warrants | 0 | 0 | 0.5 |
-| Buyback | 1 | 0 | 7.5 |
-| Treasury disposal | 2 | 6 | 10.2 |
+| Buyback | 1 | 0 | 7.2 |
+| Treasury disposal | 2 | 9 | 10.2 |
 
 ## Largest potential dilution
 
@@ -45,7 +45,9 @@ New shares as a percentage of shares outstanding. Convertible bonds and bonds wi
 | 에스넷 (038680) | KOSDAQ | 1.4 bn | n/a | 2026-12-29 |
 | 코위버 (056360) | KOSDAQ | 829 mn | n/a | 2026-12-29 |
 | 나노신소재 (121600) | KOSDAQ | 727 mn | n/a | 2026-12-28 |
+| 우림피티에스 (101170) | KOSDAQ | 559 mn | n/a | 2026-12-31 |
 | 엠플러스 (259630) | KOSDAQ | 273 mn | n/a | 2026-12-28 |
+| 우림피티에스 (101170) | KOSDAQ | 62 mn | n/a | 2026-12-31 |
 
 ## Get the full data
 
