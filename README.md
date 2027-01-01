@@ -67,13 +67,36 @@ destination: China, Taiwan, Hong Kong, the Philippines, Vietnam, Malaysia, the U
 States, Singapore, India, Japan and the rest. Unit value moves with the product mix
 as well as with prices, and the customs code has no separate line for HBM.
 
-## Korean shipbuilding and defense orders, contract by contract, since 2023
+## Korean EVs, batteries, MLCC, displays and transformers, monthly
+
+`GET /v1/market/key-exports.json` follows sixteen export products with value, net weight,
+unit value and year-over-year change, most of them since 2016.
+`GET /v1/market/key-exports/{product}.json` (PRO and ULTRA) splits one product by destination.
+
+| Product, January to November, US$ billion | 2022 | 2023 | 2024 | 2025 | 2026 | Largest destination, November 2026 |
+|---|---:|---:|---:|---:|---:|---|
+| Electric cars | 7.01 | 12.87 | 9.39 | 8.11 | 9.38 | Germany 16% |
+| Hybrid cars | 5.68 | 6.88 | 10.19 | 12.56 | 17.25 | United States 55% |
+| Lithium-ion batteries | 6.58 | 6.53 | 4.84 | 3.83 | 4.29 | United States 60% |
+| MLCC | 1.06 | 1.23 | 1.17 | 1.28 | 1.52 | China 42% |
+| OLED modules | 14.08 | 12.85 | 12.57 | 11.89 | 12.85 | Vietnam 87% |
+| Transformers above 10,000 kVA | 0.35 | 0.58 | 0.83 | 1.17 | 1.53 | United States 81% |
+| Cable above 1,000 V | 0.60 | 0.79 | 1.10 | 1.23 | 1.43 | United States 46% |
+| Carbon fiber | 0.16 | 0.22 | 0.15 | 0.10 | 0.15 | China 31% |
+
+Customs statistics have no separate line for hydrogen fuel-cell cars. Goods that Korean
+companies make in plants abroad are not Korean exports.
+
+## Korean shipbuilding and defense orders, contract by contract, since 2023, with power and battery contracts
 
 Korean yards and defense companies file large supply contracts with the regulator, in
 Korean. `GET /v1/market/orders.json` (PRO and ULTRA) turns those filings into one row per
 contract: builder, vessel type and number of ships, counterparty, region, value in won
 and US dollars, delivery date, later amendments and terminations.
 `GET /v1/market/orders-monthly.json` gives the monthly totals on every plan.
+Since January 2027 the same two documents also cover grid equipment, cable, power plants,
+nuclear services, batteries, battery materials and MLCC (35 companies in all). The table
+below is shipbuilding and defense only.
 
 | Signed in | Ships, offshore, naval (KRW tn) | Ships | LNG carriers | Container ships | LPG and ammonia | Military contracts (KRW tn) |
 |---|---:|---:|---:|---:|---:|---:|
@@ -82,7 +105,7 @@ and US dollars, delivery date, later amendments and terminations.
 | 2025 | 50.5 | 226 | 31 | 109 | 6 | 25.3 |
 | 2026 | 62.3 | 253 | 61 | 48 | 69 | 6.9 |
 
-Filings by 19 companies, terminated contracts left out, as of 1 January 2027. Only
+Filings by 19 shipbuilding and defense companies, terminated contracts left out, as of 1 January 2027. Only
 contracts above a share of company revenue must be disclosed, so these are lower than
 company order intake. A prime contractor and its subcontractors can each report a part of
 the same defense program.
