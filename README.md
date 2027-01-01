@@ -67,6 +67,26 @@ destination: China, Taiwan, Hong Kong, the Philippines, Vietnam, Malaysia, the U
 States, Singapore, India, Japan and the rest. Unit value moves with the product mix
 as well as with prices, and the customs code has no separate line for HBM.
 
+## Korean shipbuilding and defense orders, contract by contract, since 2023
+
+Korean yards and defense companies file large supply contracts with the regulator, in
+Korean. `GET /v1/market/orders.json` (PRO and ULTRA) turns those filings into one row per
+contract: builder, vessel type and number of ships, counterparty, region, value in won
+and US dollars, delivery date, later amendments and terminations.
+`GET /v1/market/orders-monthly.json` gives the monthly totals on every plan.
+
+| Signed in | Ships, offshore, naval (KRW tn) | Ships | LNG carriers | Container ships | LPG and ammonia | Military contracts (KRW tn) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2023 | 41.9 | 182 | 51 | 42 | 43 | 14.1 |
+| 2024 | 47.5 | 219 | 48 | 46 | 53 | 14.1 |
+| 2025 | 50.5 | 226 | 31 | 109 | 6 | 25.3 |
+| 2026 | 62.3 | 253 | 61 | 48 | 69 | 6.9 |
+
+Filings by 19 companies, terminated contracts left out, as of 1 January 2027. Only
+contracts above a share of company revenue must be disclosed, so these are lower than
+company order intake. A prime contractor and its subcontractors can each report a part of
+the same defense program.
+
 ## This week in Korean share counts
 
 [`digest/latest.md`](digest/latest.md) is rebuilt every day from the API: the
