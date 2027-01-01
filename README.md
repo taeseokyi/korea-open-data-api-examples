@@ -47,6 +47,26 @@ the first release of each date, so the history is not point-in-time.
 [`digest/semiconductor-exports.md`](digest/semiconductor-exports.md) is a readable
 page of the latest release, rebuilt when the Customs Service publishes a new value.
 
+## Korea memory chips by type and destination, monthly since 2016
+
+`GET /v1/market/memory-exports.json` splits Korea's memory exports into DRAM, flash,
+multi-chip packages and the rest, with value, net weight, unit value and
+year-over-year change. Values below are in US$ billion.
+
+| Month | DRAM | Flash | Multi-chip | All memory | DRAM, y/y | DRAM US$/kg |
+|---|---:|---:|---:|---:|---:|---:|
+| 2026-06 | 11.2 | 2.5 | 12.7 | 29.0 | +388% | 74,687 |
+| 2026-07 | 13.6 | 1.8 | 10.1 | 28.0 | +468% | 86,970 |
+| 2026-08 | 15.7 | 2.9 | 12.2 | 33.1 | +501% | 88,523 |
+| 2026-09 | 16.8 | 3.3 | 15.0 | 37.6 | +532% | 71,836 |
+| 2026-10 | 18.0 | 3.0 | 12.3 | 34.3 | +529% | 79,911 |
+| 2026-11 | 21.8 | 3.1 | 14.0 | 40.3 | +505% | 97,815 |
+
+`GET /v1/market/memory-destinations.json` (PRO and ULTRA) splits each type by
+destination: China, Taiwan, Hong Kong, the Philippines, Vietnam, Malaysia, the United
+States, Singapore, India, Japan and the rest. Unit value moves with the product mix
+as well as with prices, and the customs code has no separate line for HBM.
+
 ## This week in Korean share counts
 
 [`digest/latest.md`](digest/latest.md) is rebuilt every day from the API: the
@@ -143,7 +163,7 @@ Trimmed real responses (captured 2026-12-08; share events 2026-12-20, one event 
   (data.go.kr) when you display the data.
 - **No warranty, not investment advice.** Verify anything important against the
   official sources.
-- **Plans:** free 100 requests / month, $9 for 2,000, $29 for 20,000. Hard limits,
+- **Plans:** free 100 requests / month, $19 for 2,000, $49 for 20,000. Hard limits,
   no overage billing.
 - **No support.** Documentation only; issues on this repository are not monitored.
 
