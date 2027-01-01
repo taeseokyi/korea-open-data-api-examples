@@ -70,7 +70,7 @@ as well as with prices, and the customs code has no separate line for HBM.
 ## Korean EVs, batteries, MLCC, displays and transformers, monthly
 
 `GET /v1/market/key-exports.json` follows sixteen export products with value, net weight,
-unit value and year-over-year change, most of them since 2016.
+unit value and year-over-year change: eight start in 2016, three in 2017 and five in 2022.
 `GET /v1/market/key-exports/{product}.json` (PRO and ULTRA) splits one product by destination.
 
 | Product, January to November, US$ billion | 2022 | 2023 | 2024 | 2025 | 2026 | Largest destination, November 2026 |
