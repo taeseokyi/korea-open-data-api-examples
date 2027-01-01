@@ -1,4 +1,4 @@
-# Korea share-count watch: 2026-12-26 to 2027-01-01
+# Korea share-count watch: 2026-12-27 to 2027-01-02
 
 Decisions by KOSPI and KOSDAQ companies that change the number of shares, first filed in the last 7 days. Amendments are merged into the original decision, withdrawn decisions are left out. Source: OpenDART (Financial Supervisory Service). Facts from filings only: no prices, no returns, not investment advice.
 
