@@ -1,14 +1,16 @@
-# Korea Open Data API — examples
+# Korea Export & Order Data API — examples
 
 **English** | [한국어](README.ko.md)
 
-Examples and sample responses for the **Korea Open Data API**: **Korea
+Examples and sample responses for the **Korea Export & Order Data API**: **Korea
 semiconductor exports every 10 days**, plus listed-company earnings totals,
 corporate disclosure flow and Bank of Korea macro series, as small, normalized
 JSON documents with English field names.
 
-**Get a key and try it:** [Korea Open Data API on RapidAPI](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
+**Get a key and try it:** [Korea Export & Order Data API on RapidAPI](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
 (free plan: 100 requests / month).
+
+Renamed on 2 January 2027. RapidAPI still shows the earlier title, Korea Open Data API; it is the same API at the same address.
 
 ## Korea semiconductor exports, every 10 days
 

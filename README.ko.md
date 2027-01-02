@@ -1,13 +1,15 @@
-# Korea Open Data API — 예제
+# Korea Export & Order Data API — 예제
 
 [English](README.md) | **한국어**
 
-**Korea Open Data API** 의 예제와 응답 본보기입니다. **열흘마다 나오는 한국 반도체 수출**과
+**Korea Export & Order Data API** 의 예제와 응답 본보기입니다. **열흘마다 나오는 한국 반도체 수출**과
 상장사 이익 합계, 공시 흐름, 한국은행 거시 지표를 작은 JSON 문서로 제공합니다.
 필드 이름은 영어이고, 회사 이름·공시 제목 같은 원문은 한국어 그대로입니다.
 
-**키 받고 써 보기:** [RapidAPI 의 Korea Open Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
+**키 받고 써 보기:** [RapidAPI 의 Korea Export & Order Data API](https://rapidapi.com/kodata-kr-api/api/korea-open-data-api)
 (무료 요금제: 월 100건).
+
+2027년 1월 2일에 이름을 바꿨습니다. RapidAPI 화면에는 아직 예전 제목 Korea Open Data API 로 나오며, 같은 API 이고 주소도 같습니다.
 
 ## 열흘마다 나오는 한국 반도체 수출
 
